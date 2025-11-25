@@ -1,0 +1,2 @@
+extrn   _end:near
+

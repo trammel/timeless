@@ -1,0 +1,15 @@
+public  _putdoschar
+;같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같�
+; Put a charater to DOS
+; In:
+;   AL - character
+;같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같같�
+_putdoschar:
+        push eax
+        mov v86r_dl,al
+        mov v86r_ah,2
+        mov al,21h
+        int 33h
+        pop eax
+        ret
+
